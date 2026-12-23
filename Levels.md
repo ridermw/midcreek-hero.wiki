@@ -1,0 +1,26 @@
+**Each level is a hand-built room with three checkpoints and three to six jobs.** The game has levels 01 to 10; 01 to 05 are the original set. Levels 11 to 15 are not in the game ([#89](https://github.com/ridermw/midcreek-hero/issues/89)); their files stay in the repository (see the end of this page). Pictures 01 to 05 are live-game captures (desktop, 1280 x 720); 06 to 10 are native captures from the repository, so they show less of the HUD. Time limit, par and name of each level are in its file in [`levels/`](https://github.com/ridermw/midcreek-hero/tree/main/levels); job names are explained on [Jobs and mini-games](Jobs-and-mini-games).
+
+| Level | What makes it different | Jobs | Hazards |
+|---|---|---|---|
+| **01 Cold Aisle Onboarding** <img src="images/level-01.png" width="160"> | First level: run, jump, repair. Shows on-screen prompts. | Repair racks (one optional) | Patrolling cable piles |
+| **02 Hot Aisle** <img src="images/level-02.png" width="160"> | Carry a part, then diagnose before repairing. | Fetch, diagnose and repair, repair | Heat vents, cable piles |
+| **03 Cable Jungle** <img src="images/level-03.png" width="160"> | Cable trays and ladders. | Reseat cables, fetch, repair | Moving cable piles |
+| **04 Power Room** <img src="images/level-04.png" width="160"> | Lifts and the ordered switch reboot. | Reboot, diagnose and repair, fetch, repair | Spark arcs |
+| **05 Outage Night** <img src="images/level-05.png" width="160"> | Dark level. Mixes every original job. | Reseat, diagnose, fetch, reboot, a row of four racks | Drones, arcs, vents, piles |
+| **06 Cooling Gallery** <img src="images/level-06.png" width="160"> | Cooling, leak and cable jobs with electrified liquid. | Cooling, leak, cable | Electrified liquid, heat vent |
+| **07 Operations Suite** <img src="images/level-07.png" width="160"> | Rack, cable and power jobs; ladders | Assemble rack, cable, power | None |
+| **08 Fiber Exchange** <img src="images/level-08.png" width="160"> | Two cable runs and a rack | Cable (two), assemble rack | None |
+| **09 Loading Yard** <img src="images/level-09.png" width="160"> | Rack, leak and power jobs | Assemble rack, leak, power | Electrified liquid |
+| **10 Fire Response Hall** <img src="images/level-10.png" width="160"> | Two fires and a cooling job | Fire (two), cooling | Fire, heat vent |
+
+The recorded routes for levels 03 and 05 use Slide today. Slide is planned to go ([#88](https://github.com/ridermw/midcreek-hero/issues/88)); the plan for training levels and hint changes is under [#71](https://github.com/ridermw/midcreek-hero/issues/71).
+
+## How hard are they?
+
+Automated routes finish each of the ten levels, and `tests/route_budgets.json` limits how long they take. That does not measure how hard a level is for people; no player observations have been collected yet ([#61](https://github.com/ridermw/midcreek-hero/issues/61)). Time limits and par are authored values, not calculated.
+
+## Levels 11 to 15 (not in the game)
+
+Pump Station, Rooftop Air Handlers, Generator Courtyard, Facility Approach and Expansion Site. Their level files, routes and art remain, and results an old save holds for them are kept but not shown; they are no longer in the level list or Explore, and CI no longer replays them ([#89](https://github.com/ridermw/midcreek-hero/issues/89)). Their routes for 12 and 14 also use Slide.
+
+Checked against commit [`9907306`](https://github.com/ridermw/midcreek-hero/commit/9907306e02f37a0d3c1d95f9971d421cb21864cc): jobs and hazards counted from the level files.
