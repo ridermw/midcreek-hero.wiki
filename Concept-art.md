@@ -29,6 +29,6 @@ Each level has its own folder in [`art/cel-shift/environment/`](https://github.c
 ## Other pictures
 
 - Every level, as the player sees it: [Levels](Levels).
-- The prompt that made each picture sits next to it, for example `art/cel-shift/work/prompts/spool.mock.md`; how art is made is on [Making art and sound](Making-art-and-sound).
+- The prompt that made each picture is kept in the wiki's sources folder, for example [`sources/work/prompts/spool.mock.md`](https://raw.githubusercontent.com/wiki/ridermw/midcreek-hero/sources/work/prompts/spool.mock.md) (kept in the wiki, see [Art sources](Art-sources)); how art is made is on [Making art and sound](Making-art-and-sound).
 
 Checked against commit [`9907306`](https://github.com/ridermw/midcreek-hero/commit/9907306e02f37a0d3c1d95f9971d421cb21864cc). Whether each far layer is in use was checked in the level manifests; I did not check each of the 197 source sheets.

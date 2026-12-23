@@ -6,6 +6,7 @@
 - [Look and feel](Look-and-feel)
 - [Concept art](Concept-art)
 - [Making art and sound](Making-art-and-sound)
+- [Art sources](Art-sources)
 - [How the code fits together](How-the-code-fits-together)
 - [Testing and publishing](Testing-and-publishing)
 - [Decisions](Decisions)

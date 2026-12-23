@@ -27,6 +27,6 @@ Planned changes live in issues now, starting with [#71](https://github.com/rider
 
 ## What was not copied
 
-Evidence pictures in [`docs/evidence/`](https://github.com/ridermw/midcreek-hero/tree/main/docs/evidence) and [`docs/mobile/`](https://github.com/ridermw/midcreek-hero/tree/main/docs/mobile) are old captures; moving them out of the main repository is planned in [#112](https://github.com/ridermw/midcreek-hero/issues/112). The README's table of route times and its stored export size are out of date and were left out of this wiki.
+Evidence pictures from `docs/evidence/` and `docs/mobile/` were old captures; they now live on the `evidence` branch (see [Art sources](Art-sources#evidence-archive)). The README's table of route times and its stored export size are out of date and were left out of this wiki.
 
 Checked against commit [`9907306`](https://github.com/ridermw/midcreek-hero/commit/9907306e02f37a0d3c1d95f9971d421cb21864cc). The summaries come from reading each document's opening and structure, not every line of the long plans.
