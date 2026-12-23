@@ -15,7 +15,7 @@ Other groups follow the same layout: `prompts/`, `generated/` (and sometimes `pr
 The tools in `tools/` need the sources folder to render or normalize art. They stop with a message if it is missing.
 
 1. Clone this wiki next to the game: `git clone https://github.com/ridermw/midcreek-hero.wiki.git` (the sources are about 150 MB).
-2. Either pass the folder to each tool, for example `python3 tools/animation_assets.py --sources ../midcreek-hero.wiki/sources normalize man-midcreek walk`, or set it once: `export MIDCREEK_SOURCES=../midcreek-hero.wiki/sources`. The wiki clone folder itself is accepted too.
+2. Either pass the folder to each tool, for example `python3 tools/animation_assets.py --sources ../midcreek-hero.wiki/sources normalize --variant man-midcreek --clip walk`, or set it once: `export MIDCREEK_SOURCES=../midcreek-hero.wiki/sources`. The wiki clone folder itself is accepted too.
 3. Tools that write sources (previews, new sheets, `art/cel-shift/sprites/prepare.py`) write into that folder. Commit and push those files in the wiki clone, and the frames and manifests in the game repository.
 4. To check that the shipped art still matches its sources, run `python3 tools/check_art_sources.py --sources ../midcreek-hero.wiki/sources`. It remakes the environment layers and sets, the tiles and UI sprites, the walk frames and the walk and idle prompts, and compares them pixel for pixel. It is not part of the pull request checks because those checks do not have the sources. Run it when shipped art or the art tools change.
 
