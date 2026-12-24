@@ -13,7 +13,7 @@
 | **09 Loading Yard** <img src="images/level-09.png" width="160"> | Rack, leak and power jobs | Assemble rack, leak, power | Electrified liquid |
 | **10 Fire Response Hall** <img src="images/level-10.png" width="160"> | Two fires and a cooling job | Fire (two), cooling | Fire, heat vent |
 
-Slide was removed ([#88](https://github.com/ridermw/midcreek-hero/issues/88)); the plan for training levels and hint changes is under [#71](https://github.com/ridermw/midcreek-hero/issues/71).
+Slide was removed ([#88](https://github.com/ridermw/midcreek-hero/issues/88)); **Training A** ([#76](https://github.com/ridermw/midcreek-hero/issues/76)) is the first row of the work-orders list. It has no clock, stars or score and saves nothing. It teaches, one station at a time and with no instruction text, running and the pit, the ladder, the lift, the five job types behind gates, each hazard, and coolant. A hit returns you to the station start with finished jobs kept. Skip is always on screen (a button, and "Skip training" in the pause menu); reaching the exit or skipping returns to the list. It has not been tried by a first-time player. The plan for training levels and hint changes is under [#71](https://github.com/ridermw/midcreek-hero/issues/71).
 
 ## How hard are they?
 
