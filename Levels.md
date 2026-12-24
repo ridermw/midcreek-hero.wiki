@@ -10,7 +10,7 @@
 | **06 Cooling Gallery** <img src="images/level-06.png" width="160"> | Cooling, leak and cable jobs with electrified liquid. | Cooling, leak, cable | Electrified liquid, heat vent |
 | **07 Operations Suite** <img src="images/level-07.png" width="160"> | Rack, cable and power jobs; ladders | Assemble rack, cable, power | None |
 | **08 Fiber Exchange** <img src="images/level-08.png" width="160"> | Two cable runs and a rack | Cable (two, with find the break, clean the tip and match the signal panels), assemble rack | None |
-| **09 Loading Yard** <img src="images/level-09.png" width="160"> | Rack, leak and power jobs | Assemble rack, leak, power | Electrified liquid |
+| **09 Loading Yard** <img src="images/level-09.png" width="160"> | Rack, leak and power jobs | Assemble rack, leak, power. The seal is across the water: carry the chassis over the catwalk first, or cross empty-handed and walk it all later (about 11 s slower, no restart) | Electrified liquid |
 | **10 Fire Response Hall** <img src="images/level-10.png" width="160"> | Two fires and a cooling job | Fire (two), cooling | Fire, heat vent |
 
 Levels 03 to 10 also draw no hint words ([#92](https://github.com/ridermw/midcreek-hero/issues/92)). Switches and work sites show pips for their number plus a symbol and colour per work order (supplies share it), a refill is a circling arrow, a missing filter shows the filter's picture over the controller, and the task list keeps only its done and open icons. Screen readers still get every instruction. Not yet tried by a first-time player or on a real phone.
