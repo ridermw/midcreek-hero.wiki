@@ -10,7 +10,7 @@
 | B: do the thing in front of you (press or hold, shown by its picture) | E or Q | B, X or Y |
 | Pause | Escape or P | Start |
 
-Key bindings are set in [`game/input_setup.gd`](https://github.com/ridermw/midcreek-hero/blob/main/game/input_setup.gd). The hero has one speed. There are two buttons: A jumps and B does the one thing nearest you. B shows a hand (pick up), wrench (repair), magnifier (diagnose), switch, plug or door, or a gray dot when there is nothing to do; a ring around it means hold. Diagnose is B, then B again to repair.
+Key bindings are set in [`game/input_setup.gd`](https://github.com/ridermw/midcreek-hero/blob/main/game/input_setup.gd). The hero has one speed. There are two buttons: A jumps and B does the one thing nearest you. B shows a hand (pick up), wrench (repair), magnifier (diagnose), switch, plug or door, or a gray dot when there is nothing to do; a ring around it means hold. Diagnose is B, which opens a panel above the rack and pauses the world; A and B then pick a rack and blade.
 
 **Phones** (touch screens with a short edge up to 600 CSS px and a long edge up to 1000; detection is in [`web/mobile.js`](https://github.com/ridermw/midcreek-hero/blob/main/web/mobile.js)): touch the left half and drag to run or climb. Two round buttons sit at the lower right: green A (jump) higher and orange B lower, to A's left. B changes picture to match what it does. Screen readers keep direction buttons without a visible Move button. Timer and health are at the top center; Tasks is top left and Pause top right.
 

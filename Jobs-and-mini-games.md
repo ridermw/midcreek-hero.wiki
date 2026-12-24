@@ -8,7 +8,7 @@ Job types are listed in `TYPES` in [`game/task_system.gd`](https://github.com/ri
 |---|---|
 | `repair` | Stand at a red rack and hold B until it finishes. Letting go cancels progress. |
 | `fetch` | Press B at the matching PSU or DIMM to pick it up (one at a time), carry it to its marked rack, hold B to install. |
-| `diagnose_repair` | Press B at a marked rack and wait, then hold B to repair. |
+| `diagnose_repair` | Press B at a marked rack to open the find-the-red-lights panel. The world pauses. A taps to the next rack or blade (hold A to step in or out), B checks the rack or repairs the chosen blade. A wrong blade shakes the panel. Seeded faults, one to three per rack. See `game/mini_games/find_red_lights.gd`. |
 | `reseat` | Press B at a cable port three times, each within one second. A wrong or late press resets it. The sequence is fixed by the job id ([`cable_port.gd`](https://github.com/ridermw/midcreek-hero/blob/main/game/entities/cable_port.gd)). |
 | `reboot` | Press B at numbered switches 1, 2, 3 in order. Wrong order resets the group. |
 
