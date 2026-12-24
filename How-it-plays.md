@@ -7,14 +7,12 @@
 | Run | A and D, or arrows | Left stick or D pad |
 | Climb a ladder | W or Up, S or Down | Left stick or D pad |
 | Jump (hold for higher) | Space | A |
-| Slide | C or Shift | B |
-| Repair (hold or press, by job) | E | X |
-| Diagnose | Q | Y |
+| B: do the thing in front of you (press or hold, shown by its picture) | E or Q | B, X or Y |
 | Pause | Escape or P | Start |
 
-Key bindings are set in [`game/input_setup.gd`](https://github.com/ridermw/midcreek-hero/blob/main/game/input_setup.gd). The hero has one speed. Slide is still in the game; it is planned to go ([#88](https://github.com/ridermw/midcreek-hero/issues/88)), with simpler controls after it ([#63](https://github.com/ridermw/midcreek-hero/issues/63)).
+Key bindings are set in [`game/input_setup.gd`](https://github.com/ridermw/midcreek-hero/blob/main/game/input_setup.gd). The hero has one speed. There are two buttons: A jumps and B does the one thing nearest you. B shows a hand (pick up), wrench (repair), magnifier (diagnose), switch, plug or door, or a gray dot when there is nothing to do; a ring around it means hold. Diagnose is B, then B again to repair.
 
-**Phones** (touch screens with a short edge up to 600 CSS px and a long edge up to 1000; detection is in [`web/mobile.js`](https://github.com/ridermw/midcreek-hero/blob/main/web/mobile.js)): touch the left half and drag to run or climb, or tap **Move** for direction buttons. Jump and Slide sit at the lower right. Repair and Diagnose appear beside them at work sites. Timer and health are at the top center; Tasks is top left and Pause top right.
+**Phones** (touch screens with a short edge up to 600 CSS px and a long edge up to 1000; detection is in [`web/mobile.js`](https://github.com/ridermw/midcreek-hero/blob/main/web/mobile.js)): touch the left half and drag to run or climb. Two round buttons sit at the lower right: green A (jump) higher and orange B lower, to A's left. B changes picture to match what it does. Screen readers keep direction buttons without a visible Move button. Timer and health are at the top center; Tasks is top left and Pause top right.
 
 ## Rules
 

@@ -13,7 +13,7 @@
 | **09 Loading Yard** <img src="images/level-09.png" width="160"> | Rack, leak and power jobs | Assemble rack, leak, power | Electrified liquid |
 | **10 Fire Response Hall** <img src="images/level-10.png" width="160"> | Two fires and a cooling job | Fire (two), cooling | Fire, heat vent |
 
-The recorded routes for levels 03 and 05 use Slide today. Slide is planned to go ([#88](https://github.com/ridermw/midcreek-hero/issues/88)); the plan for training levels and hint changes is under [#71](https://github.com/ridermw/midcreek-hero/issues/71).
+Slide was removed ([#88](https://github.com/ridermw/midcreek-hero/issues/88)); the plan for training levels and hint changes is under [#71](https://github.com/ridermw/midcreek-hero/issues/71).
 
 ## How hard are they?
 

@@ -6,11 +6,11 @@ Job types are listed in `TYPES` in [`game/task_system.gd`](https://github.com/ri
 
 | Type | What you do |
 |---|---|
-| `repair` | Stand at a red rack and hold Repair until it finishes. Letting go cancels progress. |
-| `fetch` | Walk over the matching PSU or DIMM to pick it up (one at a time), carry it to its marked rack, hold Repair to install. |
-| `diagnose_repair` | Press Diagnose at a marked rack and wait, then hold Repair. |
-| `reseat` | Press Repair at a cable port, then press the three buttons shown, each within one second. A wrong or late press resets it. The sequence is fixed by the job id ([`cable_port.gd`](https://github.com/ridermw/midcreek-hero/blob/main/game/entities/cable_port.gd)). |
-| `reboot` | Press Repair at numbered switches 1, 2, 3 in order. Wrong order resets the group. |
+| `repair` | Stand at a red rack and hold B until it finishes. Letting go cancels progress. |
+| `fetch` | Press B at the matching PSU or DIMM to pick it up (one at a time), carry it to its marked rack, hold B to install. |
+| `diagnose_repair` | Press B at a marked rack and wait, then hold B to repair. |
+| `reseat` | Press B at a cable port three times, each within one second. A wrong or late press resets it. The sequence is fixed by the job id ([`cable_port.gd`](https://github.com/ridermw/midcreek-hero/blob/main/game/entities/cable_port.gd)). |
+| `reboot` | Press B at numbered switches 1, 2, 3 in order. Wrong order resets the group. |
 
 ## Later jobs
 
@@ -18,12 +18,12 @@ Defined in [`game/tasks/work_schema.gd`](https://github.com/ridermw/midcreek-her
 
 | Type | Steps |
 |---|---|
-| `run_cable` | Press Repair at the spool source, then at numbered anchors, then the destination. Placed anchors stay. A cable unspools behind the hero while the job is under way ([`cable_trail.gd`](https://github.com/ridermw/midcreek-hero/blob/main/game/entities/cable_trail.gd)). |
-| `assemble_rack` | Collect chassis, PSU and DIMM one at a time. Install the chassis first. Hold Diagnose to test; interrupting keeps installed parts. |
-| `extinguish_fire` | Collect the extinguisher, hold Repair from the safe position; release keeps progress. Refill at the source when empty. |
-| `restore_cooling` | Collect the filter, diagnose the controller, open the valve, install the filter, hold Repair to verify the fan. This turns off the linked heat vent. |
-| `contain_leak` | Collect the seal, close the supply valve, install the seal, then hold Repair at the drain. Partial drainage stays and the floor remains solid. |
-| `restore_power` | Collect the fuse, isolate the branch, install the fuse, hold Diagnose to test continuity, press Repair to energize. |
+| `run_cable` | Press B at the spool source, then at numbered anchors, then the destination. Placed anchors stay. A cable unspools behind the hero while the job is under way ([`cable_trail.gd`](https://github.com/ridermw/midcreek-hero/blob/main/game/entities/cable_trail.gd)). |
+| `assemble_rack` | Collect chassis, PSU and DIMM one at a time. Install the chassis first. Hold B to test; interrupting keeps installed parts. |
+| `extinguish_fire` | Collect the extinguisher, hold B from the safe position; release keeps progress. Refill at the source when empty. |
+| `restore_cooling` | Collect the filter, diagnose the controller, open the valve, install the filter, hold B to verify the fan. This turns off the linked heat vent. |
+| `contain_leak` | Collect the seal, close the supply valve, install the seal, then hold B at the drain. Partial drainage stays and the floor remains solid. |
+| `restore_power` | Collect the fuse, isolate the branch, install the fuse, hold B to test continuity, press B to energize. |
 
 ## Hazards a job can sit next to
 

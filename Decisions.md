@@ -5,7 +5,7 @@
 | Decision | Status | Why / where |
 |---|---|---|
 | Simple controls: move, jump and one action | Planned ([#63](https://github.com/ridermw/midcreek-hero/issues/63)) | Part of the goal "simple controls, no text hints, harder decisions". |
-| **Remove Slide** | Planned, **not done yet** ([#88](https://github.com/ridermw/midcreek-hero/issues/88)) | "Slide is an extra button that is rarely needed." Slide is still in the game today. Levels 03 and 05 recorded routes use it, so those obstacles change when it goes. On 2026-10-05 it had been kept ([`TODOS.md`](https://github.com/ridermw/midcreek-hero/blob/main/TODOS.md)); #71 and #88 replace that. |
+| **Remove Slide** | Done ([#88](https://github.com/ridermw/midcreek-hero/issues/88)) | "Slide is an extra button that is rarely needed." Slide and the low trays that needed it are gone; #71 and #88 replace the 2026-10-05 decision to keep it. |
 | End the game at level 10 with an overall score | Done ([#89](https://github.com/ridermw/midcreek-hero/issues/89)) | Levels 11 to 15 stay in the repository but not in the game. |
 | Jobs open a close-up panel | Planned ([#90](https://github.com/ridermw/midcreek-hero/issues/90)) | |
 | Cable ports become a reeling game | Planned ([#91](https://github.com/ridermw/midcreek-hero/issues/91)) | |
@@ -30,6 +30,6 @@
 
 ## Why was Slide removed?
 
-It has not been removed yet; the owner decided to remove it because it is an extra button that is rarely needed ([#88](https://github.com/ridermw/midcreek-hero/issues/88), [#71](https://github.com/ridermw/midcreek-hero/issues/71)). Until #88 ships, the controls on [How it plays](How-it-plays) are right.
+It was removed because it is an extra button that is rarely needed ([#88](https://github.com/ridermw/midcreek-hero/issues/88), [#71](https://github.com/ridermw/midcreek-hero/issues/71)). Controls are now run, A (jump) and B (the one thing in front of you); see [How it plays](How-it-plays).
 
 Checked against commit [`9907306`](https://github.com/ridermw/midcreek-hero/commit/9907306e02f37a0d3c1d95f9971d421cb21864cc). Statuses read from the issues on the day of writing.
