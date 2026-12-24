@@ -23,7 +23,7 @@ Defined in [`game/tasks/work_schema.gd`](https://github.com/ridermw/midcreek-her
 | `extinguish_fire` | Collect the extinguisher, hold B from the safe position; release keeps progress. Refill at the source when empty. |
 | `restore_cooling` | Collect the filter, diagnose the controller, open the valve, install the filter, hold B to verify the fan. This turns off the linked heat vent. |
 | `contain_leak` | Collect the seal, close the supply valve, install the seal, then hold B at the drain. Partial drainage stays and the floor remains solid. |
-| `restore_power` | Collect the fuse, isolate the branch, install the fuse, hold B to test continuity, press B to energize. |
+| `restore_power` | Collect the fuse, isolate the branch, install the fuse, then balance the load: B sends the next block left, A sends it right. Place 8 blocks and keep the two sides within 3 of each other. A trip clears the blocks and the same blocks come again; after 3 trips they get smaller. Power comes back the moment it finishes ([`balance_load.gd`](https://github.com/ridermw/midcreek-hero/blob/main/game/mini_games/balance_load.gd)). |
 
 ## Hazards a job can sit next to
 
