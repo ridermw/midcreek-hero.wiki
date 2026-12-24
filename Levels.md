@@ -9,7 +9,7 @@
 | **05 Outage Night** <img src="images/level-05.png" width="160"> | Dark level. Mixes every original job. | Reseat, diagnose, fetch, reboot, a row of four racks | Drones, arcs, vents, piles |
 | **06 Cooling Gallery** <img src="images/level-06.png" width="160"> | Cooling, leak and cable jobs with electrified liquid. | Cooling, leak, cable | Electrified liquid, heat vent |
 | **07 Operations Suite** <img src="images/level-07.png" width="160"> | Rack, cable and power jobs; ladders | Assemble rack, cable, power | None |
-| **08 Fiber Exchange** <img src="images/level-08.png" width="160"> | Two cable runs and a rack | Cable (two), assemble rack | None |
+| **08 Fiber Exchange** <img src="images/level-08.png" width="160"> | Two cable runs and a rack | Cable (two, with find the break, clean the tip and match the signal panels), assemble rack | None |
 | **09 Loading Yard** <img src="images/level-09.png" width="160"> | Rack, leak and power jobs | Assemble rack, leak, power | Electrified liquid |
 | **10 Fire Response Hall** <img src="images/level-10.png" width="160"> | Two fires and a cooling job | Fire (two), cooling | Fire, heat vent |
 
