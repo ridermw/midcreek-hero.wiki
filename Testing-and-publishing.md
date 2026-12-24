@@ -11,7 +11,7 @@ tools/godot_test.sh tests/polish_test.gd POLISH_TEST
 
 The script takes a test file and its name in capitals. A test passes only when the script exits zero and prints `NAME_COMPLETE: N checks, 0 failures` ([`tools/godot_test.sh`](https://github.com/ridermw/midcreek-hero/blob/main/tools/godot_test.sh)). Other test types:
 
-- Web: `node --test tests/*_test.cjs`
+- Web: `node --test tests/*_test.cjs`. `tests/audio_guard_test.cjs` covers web sound: it is silenced while the page is hidden, and only the most recently opened or used copy of the game makes sound (older copies get it back on a tap, click, key or controller button). `tests/audio_guard_browser_test.mjs` checks the same on an exported build in a real browser; it needs Playwright and is not run in CI.
 - Python: `python3 -m pip install -r tools/requirements.txt`, then `python3 -m unittest discover -s tests -p 'test_*.py'` (audio tests also need `ffmpeg`)
 
 ## Which test covers what
