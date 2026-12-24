@@ -2,7 +2,7 @@
 
 | Level | What makes it different | Jobs | Hazards |
 |---|---|---|---|
-| **01 Cold Aisle Onboarding** <img src="images/level-01.png" width="160"> | First level: run, jump, repair. Shows on-screen prompts. | Repair racks (one optional) | Patrolling cable piles |
+| **01 Cold Aisle Onboarding** <img src="images/level-01.png" width="160"> | First level: run, jump, repair. Draws no hint words (#74): a floor gap, a lit machine with the part's shape and colour, and an exit that opens. Screen readers still get the instructions. Not yet tried by a first-time player. | Repair racks (one optional) | Patrolling cable piles |
 | **02 Hot Aisle** <img src="images/level-02.png" width="160"> | Carry a part, then diagnose before repairing. | Fetch, diagnose and repair, repair | Heat vents, cable piles |
 | **03 Cable Jungle** <img src="images/level-03.png" width="160"> | Cable trays and ladders. | Reseat cables, fetch, repair | Moving cable piles |
 | **04 Power Room** <img src="images/level-04.png" width="160"> | Lifts and the ordered switch reboot. | Reboot, diagnose and repair, fetch, repair | Spark arcs |
